@@ -1,0 +1,144 @@
+html {
+  scroll-behavior: smooth;
+}
+/* Reset & Base */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background: #fbfaf9;
+  color: grey;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+/* Navbar */
+header {
+  position: fixed;
+  width: 100%;
+  top: 0;
+  background-color: #ffffff;
+  color: #1e3a8a;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 30px;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+  z-index: 999;
+  transition: background-color 0.3s ease;
+}
+
+header.scrolled {
+  background-color: #1e3a8a;
+  color: #ffffff;
+}
+
+header .logo {
+  font-size: 1.5rem;
+  font-weight: bold;
+}
+
+header .logo span {
+  color: #9a9e2e;
+}
+
+nav ul {
+  display: flex;
+  gap: 25px;
+  list-style: none;
+}
+
+nav ul li a {
+  font-weight: 500;
+  transition: color 0.3s;
+}
+
+nav ul li a:hover {
+  color: #3b82f6;
+}
+
+/* Hero Section */
+.hero {
+  padding-top: 120px;
+  text-align: center;
+  background: linear-gradient(to right, hsl(31, 32%, 75%), #e2e6eb);
+  color: white;
+  min-height: 100vh;
+}
+
+.hero h1 {
+  font-size: 3rem;
+  margin-bottom: 10px;
+}
+
+.hero p {
+  font-size: 1.2rem;
+  margin-bottom: 40px;
+}
+
+/* Gradient Shapes */
+.shapes {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 30px;
+  margin-top: 20px;
+}
+
+.square {
+  width: 100px;
+  height: 100px;
+}
+
+.circle {
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+}
+
+.blue-gradient {
+  background: linear-gradient(135deg, #8d2874, #8f0e88);
+}
+
+.gradient-circle {
+  background: radial-gradient(circle at center, #80cac4, #7fd8d8);
+}
+
+/* About Section */
+#about {
+  padding: 80px 20px;
+  text-align: center;
+  background: #f1f9f9;
+}
+
+#about h2 {
+  font-size: 2rem;
+  margin-bottom: 20px;
+  color: #1e40af;
+}
+
+#about p {
+  max-width: 600px;
+  margin: auto;
+  font-size: 1.1rem;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  nav ul {
+    flex-direction: column;
+    gap: 10px;
+  }
+  header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}
